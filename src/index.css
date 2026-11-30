@@ -1080,6 +1080,10 @@ html, body {
     font-size: 2.3rem;
   }
 
+  .event-timing-section {
+    margin-top: 24px;
+  }
+
   .single-photo-card {
     height: 380px;
     max-width: 320px;
@@ -1087,9 +1091,9 @@ html, body {
 
   /* 3-Photo Collage Responsive */
   .gallery-collage-grid {
-    height: 290px;
+    height: 380px;
     gap: 9px;
-    max-width: 340px;
+    max-width: 320px;
   }
 
   .collage-photo-card {
