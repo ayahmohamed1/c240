@@ -275,6 +275,7 @@ export default function App() {
                     }}
                   />
                 </div>
+                <p className="timing-intro-label">{INVITATION_DATA.schedule.headingEn}</p>
               </div>
             </section>
 
@@ -287,7 +288,6 @@ export default function App() {
 
             {/* 5. EVENT TIMING & DATE (MATCHING SCREENSHOT RHYTHM) */}
             <section className="event-timing-section">
-              <p className="timing-intro-label">{INVITATION_DATA.schedule.headingEn}</p>
               <h3 className="timing-big-hour" dir="ltr" style={{ direction: 'ltr', display: 'inline-block' }}>
                 {INVITATION_DATA.schedule.timeDisplay}
               </h3>
